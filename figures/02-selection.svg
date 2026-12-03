@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 455" role="img"><title>Supervision at a fixed 10,000 images</title><desc>Observed class–image labels  /  Each image has 18 possible binary labels.</desc><rect width="960" height="455" fill="white"/>
+<text x="32" y="44" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="30">Supervision at a fixed 10,000 images</text>
+<text x="33" y="74" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Observed class–image labels  /  Each image has 18 possible binary labels.</text>
+<path d="M32 92 L928 92" stroke="#d5dfe6" stroke-width="1"/>
+<text x="32" y="142" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="19">Random</text>
+<text x="160" y="142" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="17">10,017 positive   +   4,232 negative   =   14,249 verified</text>
+<rect x="160" y="152" width="42.294" height="13" fill="#087e78"/>
+<rect x="202.29399999999998" y="152" width="17.868444444444446" height="13" fill="#b6511b"/>
+<rect x="220.16244444444442" y="152" width="699.8375555555556" height="13" fill="#d5dfe6"/>
+<text x="910" y="142" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="15">165,751 unknown</text>
+<text x="32" y="211" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="19">Label-aware</text>
+<text x="160" y="211" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="17">16,353 positive   +   8,007 negative   =   24,360 verified</text>
+<rect x="160" y="221" width="69.046" height="13" fill="#087e78"/>
+<rect x="229.046" y="221" width="33.80733333333333" height="13" fill="#b6511b"/>
+<rect x="262.85333333333335" y="221" width="657.1466666666666" height="13" fill="#d5dfe6"/>
+<text x="910" y="211" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="15">155,640 unknown</text>
+<text x="32" y="278" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="19">Images by number of observed labels</text>
+<rect x="55" y="336.21818181818185" width="32" height="48.78181818181818" fill="#2566ad"/>
+<text x="71" y="329.21818181818185" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">2683</text>
+<text x="90" y="407" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">0</text>
+<rect x="205" y="319.6" width="32" height="65.4" fill="#2566ad"/>
+<text x="221" y="312.6" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">3597</text>
+<text x="240" y="407" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">1</text>
+<rect x="355" y="353.8727272727273" width="32" height="31.12727272727273" fill="#2566ad"/>
+<text x="371" y="346.8727272727273" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">1712</text>
+<text x="390" y="407" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">2</text>
+<rect x="505" y="364.56363636363636" width="32" height="20.436363636363637" fill="#2566ad"/>
+<text x="521" y="357.56363636363636" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">1124</text>
+<text x="540" y="407" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">3</text>
+<rect x="655" y="373.6545454545454" width="32" height="11.345454545454546" fill="#2566ad"/>
+<text x="671" y="366.6545454545454" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">624</text>
+<text x="690" y="407" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">4</text>
+<rect x="805" y="380.27272727272725" width="32" height="4.7272727272727275" fill="#2566ad"/>
+<text x="821" y="373.27272727272725" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">260</text>
+<text x="840" y="407" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">5+</text>
+<rect x="98" y="356.8545454545455" width="32" height="28.145454545454545" fill="#087e78"/>
+<text x="114" y="349.8545454545455" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">1548</text>
+<rect x="248" y="346.76363636363635" width="32" height="38.236363636363635" fill="#087e78"/>
+<text x="264" y="339.76363636363635" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">2103</text>
+<rect x="398" y="351.3090909090909" width="32" height="33.69090909090909" fill="#087e78"/>
+<text x="414" y="344.3090909090909" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">1853</text>
+<rect x="548" y="356.76363636363635" width="32" height="28.236363636363638" fill="#087e78"/>
+<text x="564" y="349.76363636363635" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">1553</text>
+<rect x="698" y="357.3454545454546" width="32" height="27.654545454545456" fill="#087e78"/>
+<text x="714" y="350.3454545454546" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">1521</text>
+<rect x="848" y="359.1454545454545" width="32" height="25.854545454545455" fill="#087e78"/>
+<text x="864" y="352.1454545454545" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">1422</text>
+<text x="32" y="439" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Selection uses verified SQL rows, weighted quota deficits across 36 cells, then a stable fill.</text>
+</svg>

@@ -1,0 +1,112 @@
+[
+  {
+    "file": "cohorts/combined_valid_train_150k.jsonl.gz",
+    "destination": "expansion50k/combined_valid_train_150k.jsonl",
+    "sha256": "4ea6e2437e090bb86c37d5a04d6f958ba65eff8b0d2d7ceaad4a375f4679d8b8"
+  },
+  {
+    "file": "cohorts/label_aware_25000_selection123.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/label_aware_25000_selection123.jsonl",
+    "sha256": "ff9fa1e727deaab5491050395a1d5d828061d3f7487b2da95c0fb1c790572356"
+  },
+  {
+    "file": "cohorts/label_aware_25000_selection2026.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/label_aware_25000_selection2026.jsonl",
+    "sha256": "d3116e58f5b8e99a87f0b8f780973dd09bf84bdae8513403d9f13d176f6f3040"
+  },
+  {
+    "file": "cohorts/label_aware_25000_selection42.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/label_aware_25000_selection42.jsonl",
+    "sha256": "56f578d5374ddf9fe3b7a6033553299d2405cad266f730003cd0ede3417f1afd"
+  },
+  {
+    "file": "cohorts/label_aware_50000_selection123.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/label_aware_50000_selection123.jsonl",
+    "sha256": "aa77c6b45e8827f52aec5120d0461a96d6cc7d9520b7e4ec0f099b52a77cf592"
+  },
+  {
+    "file": "cohorts/label_aware_50000_selection2026.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/label_aware_50000_selection2026.jsonl",
+    "sha256": "6ee61a3395f2a1299a92661086cf5f2855d69e8164f890db878dba5d68bc9b37"
+  },
+  {
+    "file": "cohorts/label_aware_50000_selection42.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/label_aware_50000_selection42.jsonl",
+    "sha256": "a8eef07d5cb60ec3e3af781f5ad7105f8b704d3b6dd08f201b1d5d9a43b87bab"
+  },
+  {
+    "file": "cohorts/label_aware_7500_selection123.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/label_aware_7500_selection123.jsonl",
+    "sha256": "0112afa571ae5ad03252cee44e55e7f2ec7a32e1c160b5821d896320b5ba3bf0"
+  },
+  {
+    "file": "cohorts/label_aware_7500_selection2026.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/label_aware_7500_selection2026.jsonl",
+    "sha256": "0863bf0dcc94a4ad305c981480e2200ac981b4263a71c5a662388148e6eac455"
+  },
+  {
+    "file": "cohorts/label_aware_7500_selection42.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/label_aware_7500_selection42.jsonl",
+    "sha256": "d72c35f3cee8b35cd2abfc49e9765ab88198c906198eeb8789a037342e6abfe8"
+  },
+  {
+    "file": "cohorts/random_25000_selection123.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/random_25000_selection123.jsonl",
+    "sha256": "c7ef069de0d64ba2db2dd85922a210d0f60c4027947e5ea62dee15e37d6cb03c"
+  },
+  {
+    "file": "cohorts/random_25000_selection2026.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/random_25000_selection2026.jsonl",
+    "sha256": "7a44444d8fdace822282ced588e236a1383ea5f4f01e62784146033a573dc241"
+  },
+  {
+    "file": "cohorts/random_25000_selection42.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/random_25000_selection42.jsonl",
+    "sha256": "7575d2df9cde6cbfd1917515f29938605e809185c63123d43bdc3b9558fdd9d4"
+  },
+  {
+    "file": "cohorts/random_7500_selection123.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/random_7500_selection123.jsonl",
+    "sha256": "7c7e6cc768cec542c2597eb4f8e136a02dd51e5661aa3f81ae8d888ccf89b135"
+  },
+  {
+    "file": "cohorts/random_7500_selection2026.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/random_7500_selection2026.jsonl",
+    "sha256": "9b936f41fbd13aa191e94b0627549a666fd872c1c4b70d990c3a4f1ab6fd5753"
+  },
+  {
+    "file": "cohorts/random_7500_selection42.jsonl.gz",
+    "destination": "manifests/data_efficiency_frontier/random_7500_selection42.jsonl",
+    "sha256": "cf4a39b8f62c68e8b1fb60f2514cec95eb5c1b156f66b66ccb230f12cab37870"
+  },
+  {
+    "file": "cohorts/label_aware_1000.jsonl.gz",
+    "destination": "manifests/data_efficiency_small/label_aware_1000.jsonl",
+    "sha256": "cfe8be82a60cb5390512f0c4ff6d4a7fad8606d655d10d8ed225df1367f0b8ea"
+  },
+  {
+    "file": "cohorts/label_aware_5000.jsonl.gz",
+    "destination": "manifests/data_efficiency_small/label_aware_5000.jsonl",
+    "sha256": "00c6c96e1cdc1e92732dcb23ce4140a41f6b2fdbbc2a9332da16bf393e22b239"
+  },
+  {
+    "file": "cohorts/random_1000.jsonl.gz",
+    "destination": "manifests/data_efficiency_small/random_1000.jsonl",
+    "sha256": "b8e1945b184b38c750b472f1084aa60ac9d0c8d5072f33e54fcd347f4acfbbc0"
+  },
+  {
+    "file": "cohorts/random_5000.jsonl.gz",
+    "destination": "manifests/data_efficiency_small/random_5000.jsonl",
+    "sha256": "f70595a03413058d964dcf8aa5245e487987bf66e0e7a9ee00e475b955e5c7ce"
+  },
+  {
+    "file": "cohorts/official_validation.jsonl.gz",
+    "destination": "manifests/official_validation.jsonl",
+    "sha256": "46ddddf1059df92ca7e0455e35bad93bc571f5d7f6357548a52d103f16f70c19"
+  },
+  {
+    "file": "cohorts/E1_balanced_10k.jsonl.gz",
+    "destination": "reports/balanced_10k_selection/E1_balanced_10k.jsonl",
+    "sha256": "f597d9d7a2209982108f51647f9c8511c5ae21d2e95912d3f670e44d1eece6f7"
+  }
+]

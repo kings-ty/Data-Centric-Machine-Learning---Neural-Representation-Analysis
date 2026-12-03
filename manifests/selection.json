@@ -1,0 +1,94 @@
+{
+  "classes": [
+    {
+      "id": "/m/01g317",
+      "name": "Person",
+      "category": "Humans and clothing"
+    },
+    {
+      "id": "/m/09j2d",
+      "name": "Clothing",
+      "category": "Humans and clothing"
+    },
+    {
+      "id": "/m/0bt9lr",
+      "name": "Dog",
+      "category": "Animals"
+    },
+    {
+      "id": "/m/015p6",
+      "name": "Bird",
+      "category": "Animals"
+    },
+    {
+      "id": "/m/0ch_cf",
+      "name": "Fish",
+      "category": "Animals"
+    },
+    {
+      "id": "/m/0k4j",
+      "name": "Car",
+      "category": "Vehicles and transportation"
+    },
+    {
+      "id": "/m/019jd",
+      "name": "Boat",
+      "category": "Vehicles and transportation"
+    },
+    {
+      "id": "/m/0199g",
+      "name": "Bicycle",
+      "category": "Vehicles and transportation"
+    },
+    {
+      "id": "/m/01mzpv",
+      "name": "Chair",
+      "category": "Household objects and furniture"
+    },
+    {
+      "id": "/m/04dr76w",
+      "name": "Bottle",
+      "category": "Household objects and furniture"
+    },
+    {
+      "id": "/m/07c52",
+      "name": "Television",
+      "category": "Electronics"
+    },
+    {
+      "id": "/m/0hg7b",
+      "name": "Microphone",
+      "category": "Electronics"
+    },
+    {
+      "id": "/m/02xwb",
+      "name": "Fruit",
+      "category": "Food"
+    },
+    {
+      "id": "/m/09728",
+      "name": "Bread",
+      "category": "Food"
+    },
+    {
+      "id": "/m/07k1x",
+      "name": "Tool",
+      "category": "Tools and equipment"
+    },
+    {
+      "id": "/m/05y5lj",
+      "name": "Sports equipment",
+      "category": "Tools and equipment"
+    },
+    {
+      "id": "/m/07j7r",
+      "name": "Tree",
+      "category": "Nature and plants"
+    },
+    {
+      "id": "/m/0c9ph5",
+      "name": "Flower",
+      "category": "Nature and plants"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 425" role="img"><title>Where fine-tuning enters ResNet-18</title><desc>Architecture schematic  /  Shapes for one 224 × 224 RGB crop; stage labels give channels × spatial side².</desc><rect width="960" height="425" fill="white"/>
+<text x="32" y="44" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="30">Where fine-tuning enters ResNet-18</text>
+<text x="33" y="74" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Architecture schematic  /  Shapes for one 224 × 224 RGB crop; stage labels give channels × spatial side².</text>
+<path d="M32 92 L928 92" stroke="#d5dfe6" stroke-width="1"/>
+<text x="210" y="130" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="15">Input</text>
+<text x="210" y="154" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">3 × 224²</text>
+<text x="301" y="130" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="15">Stem</text>
+<text x="301" y="154" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">64 × 56²</text>
+<text x="392" y="130" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="15">Layer 1</text>
+<text x="392" y="154" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">64 × 56²</text>
+<text x="483" y="130" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="15">Layer 2</text>
+<text x="483" y="154" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">128 × 28²</text>
+<text x="574" y="130" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="15">Layer 3</text>
+<text x="574" y="154" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">256 × 14²</text>
+<text x="665" y="130" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="15">Layer 4</text>
+<text x="665" y="154" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">512 × 7²</text>
+<text x="756" y="130" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="15">GAP</text>
+<text x="756" y="154" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">512-D</text>
+<text x="847" y="130" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="middle" font-size="15">Head</text>
+<text x="847" y="154" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="13">18 logits</text>
+<text x="32" y="201" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="18">Linear probe</text>
+<text x="32" y="222" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">9,234 · 0.1%</text>
+<rect x="170" y="182" width="81" height="33" fill="#f2f6f8"/>
+<text x="210" y="204" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">—</text>
+<rect x="261" y="182" width="81" height="33" fill="#f2f6f8"/>
+<text x="301" y="204" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">fixed</text>
+<rect x="352" y="182" width="81" height="33" fill="#f2f6f8"/>
+<text x="392" y="204" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">fixed</text>
+<rect x="443" y="182" width="81" height="33" fill="#f2f6f8"/>
+<text x="483" y="204" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">fixed</text>
+<rect x="534" y="182" width="81" height="33" fill="#f2f6f8"/>
+<text x="574" y="204" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">fixed</text>
+<rect x="625" y="182" width="81" height="33" fill="#f2f6f8"/>
+<text x="665" y="204" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">fixed</text>
+<rect x="716" y="182" width="81" height="33" fill="#f2f6f8"/>
+<text x="756" y="204" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">—</text>
+<rect x="807" y="182" width="81" height="33" fill="#087e78"/>
+<text x="847" y="204" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">train</text>
+<text x="32" y="267" fill="#7351a2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="18">Layer 4 + head</text>
+<text x="32" y="288" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">8,402,962 · 75.1%</text>
+<rect x="170" y="248" width="81" height="33" fill="#f2f6f8"/>
+<text x="210" y="270" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">—</text>
+<rect x="261" y="248" width="81" height="33" fill="#f2f6f8"/>
+<text x="301" y="270" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">fixed</text>
+<rect x="352" y="248" width="81" height="33" fill="#f2f6f8"/>
+<text x="392" y="270" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">fixed</text>
+<rect x="443" y="248" width="81" height="33" fill="#f2f6f8"/>
+<text x="483" y="270" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">fixed</text>
+<rect x="534" y="248" width="81" height="33" fill="#f2f6f8"/>
+<text x="574" y="270" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">fixed</text>
+<rect x="625" y="248" width="81" height="33" fill="#087e78"/>
+<text x="665" y="270" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">train</text>
+<rect x="716" y="248" width="81" height="33" fill="#f2f6f8"/>
+<text x="756" y="270" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">—</text>
+<rect x="807" y="248" width="81" height="33" fill="#087e78"/>
+<text x="847" y="270" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">train</text>
+<text x="32" y="333" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="18">Full fine-tuning</text>
+<text x="32" y="354" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">11,185,746 · 100.0%</text>
+<rect x="170" y="314" width="81" height="33" fill="#f2f6f8"/>
+<text x="210" y="336" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">—</text>
+<rect x="261" y="314" width="81" height="33" fill="#087e78"/>
+<text x="301" y="336" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">train</text>
+<rect x="352" y="314" width="81" height="33" fill="#087e78"/>
+<text x="392" y="336" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">train</text>
+<rect x="443" y="314" width="81" height="33" fill="#087e78"/>
+<text x="483" y="336" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">train</text>
+<rect x="534" y="314" width="81" height="33" fill="#087e78"/>
+<text x="574" y="336" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">train</text>
+<rect x="625" y="314" width="81" height="33" fill="#087e78"/>
+<text x="665" y="336" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">train</text>
+<rect x="716" y="314" width="81" height="33" fill="#f2f6f8"/>
+<text x="756" y="336" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">—</text>
+<rect x="807" y="314" width="81" height="33" fill="#087e78"/>
+<text x="847" y="336" fill="white" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="15">train</text>
+<text x="32" y="391" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Stem includes conv1 (64 × 112²), BatchNorm, ReLU and max pool. GAP averages each final channel.</text>
+</svg>

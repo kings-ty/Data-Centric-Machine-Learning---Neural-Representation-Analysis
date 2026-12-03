@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 555" role="img"><title>How many images reach the same validation mAP?</title><desc>Best official validation mAP (%)  /  Mean ± one SD. Training sizes are spaced categorically.</desc><rect width="960" height="555" fill="white"/>
+<text x="32" y="44" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="30">How many images reach the same validation mAP?</text>
+<text x="33" y="74" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Best official validation mAP (%)  /  Mean ± one SD. Training sizes are spaced categorically.</text>
+<path d="M32 92 L928 92" stroke="#d5dfe6" stroke-width="1"/>
+<text x="62" y="133" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="23">3 epochs</text>
+<path d="M62 382 L436 382" stroke="#d5dfe6" stroke-width="1"/>
+<text x="54" y="386" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">76</text>
+<path d="M62 336 L436 336" stroke="#d5dfe6" stroke-width="1"/>
+<text x="54" y="340" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">78</text>
+<path d="M62 290 L436 290" stroke="#d5dfe6" stroke-width="1"/>
+<text x="54" y="294" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">80</text>
+<path d="M62 244 L436 244" stroke="#d5dfe6" stroke-width="1"/>
+<text x="54" y="248" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">82</text>
+<path d="M62 198 L436 198" stroke="#d5dfe6" stroke-width="1"/>
+<text x="54" y="202" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">84</text>
+<path d="M62 152 L436 152" stroke="#d5dfe6" stroke-width="1"/>
+<text x="54" y="156" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">86</text>
+<text x="77" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">1k</text>
+<text x="145" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">5k</text>
+<text x="213" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">7.5k</text>
+<text x="281" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">10k</text>
+<text x="349" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">25k</text>
+<text x="417" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">50k</text>
+<path d="M74 365.1908862927308 L74 334.01786348413145" stroke="#2566ad" stroke-width="2"/>
+<path d="M70 365.1908862927308 L78 365.1908862927308" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M70 334.01786348413145 L78 334.01786348413145" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M142 273.39710493144145 L142 256.1337164173026" stroke="#2566ad" stroke-width="2"/>
+<path d="M138 273.39710493144145 L146 273.39710493144145" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M138 256.1337164173026 L146 256.1337164173026" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M210 247.5677790927142 L210 229.51289427971318" stroke="#2566ad" stroke-width="2"/>
+<path d="M206 247.5677790927142 L214 247.5677790927142" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M206 229.51289427971318 L214 229.51289427971318" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M278 253.69027760305715 L278 232.92110976481902" stroke="#2566ad" stroke-width="2"/>
+<path d="M274 253.69027760305715 L282 253.69027760305715" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M274 232.92110976481902 L282 232.92110976481902" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M346 204.83557049470454 L346 199.82901382656763" stroke="#2566ad" stroke-width="2"/>
+<path d="M342 204.83557049470454 L350 204.83557049470454" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M342 199.82901382656763 L350 199.82901382656763" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M414 209.55446505698777 L414 178.62557168243035" stroke="#2566ad" stroke-width="2"/>
+<path d="M410 209.55446505698777 L418 209.55446505698777" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M410 178.62557168243035 L418 178.62557168243035" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M74 349.6043748884311 L142 264.765410674372" stroke="#2566ad" stroke-width="2"/>
+<path d="M142 264.765410674372 L210 238.54033668621366" stroke="#2566ad" stroke-width="2"/>
+<path d="M210 238.54033668621366 L278 243.3056936839381" stroke="#2566ad" stroke-width="2"/>
+<path d="M278 243.3056936839381 L346 202.3322921606361" stroke="#2566ad" stroke-width="2"/>
+<path d="M346 202.3322921606361 L414 194.09001836970907" stroke="#2566ad" stroke-width="2"/>
+<circle cx="74" cy="349.6043748884311" r="4.5" fill="#2566ad"/>
+<circle cx="142" cy="264.765410674372" r="4.5" fill="#2566ad"/>
+<circle cx="210" cy="238.54033668621366" r="4.5" fill="#2566ad"/>
+<circle cx="278" cy="243.3056936839381" r="4.5" fill="#2566ad"/>
+<circle cx="346" cy="202.3322921606361" r="4.5" fill="#2566ad"/>
+<circle cx="414" cy="194.09001836970907" r="4.5" fill="#2566ad"/>
+<path d="M80 362.4420298881881 L80 348.90079547843754" stroke="#087e78" stroke-width="2"/>
+<path d="M76 362.4420298881881 L84 362.4420298881881" stroke="#087e78" stroke-width="1.5"/>
+<path d="M76 348.90079547843754 L84 348.90079547843754" stroke="#087e78" stroke-width="1.5"/>
+<path d="M148 272.234258353041 L148 248.01528453011645" stroke="#087e78" stroke-width="2"/>
+<path d="M144 272.234258353041 L152 272.234258353041" stroke="#087e78" stroke-width="1.5"/>
+<path d="M144 248.01528453011645 L152 248.01528453011645" stroke="#087e78" stroke-width="1.5"/>
+<path d="M216 229.9335853435327 L216 217.00382135137755" stroke="#087e78" stroke-width="2"/>
+<path d="M212 229.9335853435327 L220 229.9335853435327" stroke="#087e78" stroke-width="1.5"/>
+<path d="M212 217.00382135137755 L220 217.00382135137755" stroke="#087e78" stroke-width="1.5"/>
+<path d="M284 213.77492000234486 L284 212.0873990081654" stroke="#087e78" stroke-width="2"/>
+<path d="M280 213.77492000234486 L288 213.77492000234486" stroke="#087e78" stroke-width="1.5"/>
+<path d="M280 212.0873990081654 L288 212.0873990081654" stroke="#087e78" stroke-width="1.5"/>
+<path d="M352 189.60976834989884 L352 182.85812999646384" stroke="#087e78" stroke-width="2"/>
+<path d="M348 189.60976834989884 L356 189.60976834989884" stroke="#087e78" stroke-width="1.5"/>
+<path d="M348 182.85812999646384 L356 182.85812999646384" stroke="#087e78" stroke-width="1.5"/>
+<path d="M420 177.46731946140346 L420 167.3707875155435" stroke="#087e78" stroke-width="2"/>
+<path d="M416 177.46731946140346 L424 177.46731946140346" stroke="#087e78" stroke-width="1.5"/>
+<path d="M416 167.3707875155435 L424 167.3707875155435" stroke="#087e78" stroke-width="1.5"/>
+<path d="M80 355.67141268331284 L148 260.12477144157873" stroke="#087e78" stroke-width="2"/>
+<path d="M148 260.12477144157873 L216 223.46870334745512" stroke="#087e78" stroke-width="2"/>
+<path d="M216 223.46870334745512 L284 212.9311595052551" stroke="#087e78" stroke-width="2"/>
+<path d="M284 212.9311595052551 L352 186.23394917318137" stroke="#087e78" stroke-width="2"/>
+<path d="M352 186.23394917318137 L420 172.41905348847348" stroke="#087e78" stroke-width="2"/>
+<rect x="75.5" y="351.17141268331284" width="9.0" height="9.0" fill="#087e78"/>
+<rect x="143.5" y="255.62477144157873" width="9.0" height="9.0" fill="#087e78"/>
+<rect x="211.5" y="218.96870334745512" width="9.0" height="9.0" fill="#087e78"/>
+<rect x="279.5" y="208.4311595052551" width="9.0" height="9.0" fill="#087e78"/>
+<rect x="347.5" y="181.73394917318137" width="9.0" height="9.0" fill="#087e78"/>
+<rect x="415.5" y="167.91905348847348" width="9.0" height="9.0" fill="#087e78"/>
+<text x="532" y="133" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="23">10 epochs</text>
+<path d="M532 382 L906 382" stroke="#d5dfe6" stroke-width="1"/>
+<text x="524" y="386" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">76</text>
+<path d="M532 336 L906 336" stroke="#d5dfe6" stroke-width="1"/>
+<text x="524" y="340" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">78</text>
+<path d="M532 290 L906 290" stroke="#d5dfe6" stroke-width="1"/>
+<text x="524" y="294" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">80</text>
+<path d="M532 244 L906 244" stroke="#d5dfe6" stroke-width="1"/>
+<text x="524" y="248" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">82</text>
+<path d="M532 198 L906 198" stroke="#d5dfe6" stroke-width="1"/>
+<text x="524" y="202" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">84</text>
+<path d="M532 152 L906 152" stroke="#d5dfe6" stroke-width="1"/>
+<text x="524" y="156" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="end" font-size="13">86</text>
+<text x="547" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">1k</text>
+<text x="615" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">5k</text>
+<text x="683" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">7.5k</text>
+<text x="751" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">10k</text>
+<text x="819" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">25k</text>
+<text x="887" y="433" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="middle" font-size="14">50k</text>
+<path d="M544 342.3987515693439 L544 335.8203796979355" stroke="#2566ad" stroke-width="2"/>
+<path d="M540 342.3987515693439 L548 342.3987515693439" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M540 335.8203796979355 L548 335.8203796979355" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M680 244.7810223687924 L680 224.53846792027906" stroke="#2566ad" stroke-width="2"/>
+<path d="M676 244.7810223687924 L684 244.7810223687924" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M676 224.53846792027906 L684 224.53846792027906" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M816 203.35165879264966 L816 193.55935262200046" stroke="#2566ad" stroke-width="2"/>
+<path d="M812 203.35165879264966 L820 203.35165879264966" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M812 193.55935262200046 L820 193.55935262200046" stroke="#2566ad" stroke-width="1.5"/>
+<path d="M544 339.1095656336397 L680 234.65974514453575" stroke="#2566ad" stroke-width="2"/>
+<path d="M680 234.65974514453575 L816 198.45550570732507" stroke="#2566ad" stroke-width="2"/>
+<circle cx="544" cy="339.1095656336397" r="4.5" fill="#2566ad"/>
+<circle cx="680" cy="234.65974514453575" r="4.5" fill="#2566ad"/>
+<circle cx="816" cy="198.45550570732507" r="4.5" fill="#2566ad"/>
+<path d="M550 341.0073676796005 L550 326.5748022668548" stroke="#087e78" stroke-width="2"/>
+<path d="M546 341.0073676796005 L554 341.0073676796005" stroke="#087e78" stroke-width="1.5"/>
+<path d="M546 326.5748022668548 L554 326.5748022668548" stroke="#087e78" stroke-width="1.5"/>
+<path d="M686 226.5890512827528 L686 212.02488251396744" stroke="#087e78" stroke-width="2"/>
+<path d="M682 226.5890512827528 L690 226.5890512827528" stroke="#087e78" stroke-width="1.5"/>
+<path d="M682 212.02488251396744 L690 212.02488251396744" stroke="#087e78" stroke-width="1.5"/>
+<path d="M822 184.45969315930438 L822 181.95869775916123" stroke="#087e78" stroke-width="2"/>
+<path d="M818 184.45969315930438 L826 184.45969315930438" stroke="#087e78" stroke-width="1.5"/>
+<path d="M818 181.95869775916123 L826 181.95869775916123" stroke="#087e78" stroke-width="1.5"/>
+<path d="M890 161.2420777482044 L890 158.64582342201018" stroke="#087e78" stroke-width="2"/>
+<path d="M886 161.2420777482044 L894 161.2420777482044" stroke="#087e78" stroke-width="1.5"/>
+<path d="M886 158.64582342201018 L894 158.64582342201018" stroke="#087e78" stroke-width="1.5"/>
+<path d="M550 333.79108497322767 L686 219.30696689836012" stroke="#087e78" stroke-width="2"/>
+<path d="M686 219.30696689836012 L822 183.20919545923277" stroke="#087e78" stroke-width="2"/>
+<path d="M822 183.20919545923277 L890 159.9439505851073" stroke="#087e78" stroke-width="2"/>
+<rect x="545.5" y="329.29108497322767" width="9.0" height="9.0" fill="#087e78"/>
+<rect x="681.5" y="214.80696689836012" width="9.0" height="9.0" fill="#087e78"/>
+<rect x="817.5" y="178.70919545923277" width="9.0" height="9.0" fill="#087e78"/>
+<rect x="885.5" y="155.4439505851073" width="9.0" height="9.0" fill="#087e78"/>
+<text x="32" y="466" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="17">●  Random</text>
+<text x="190" y="466" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="17">■  Label-aware</text>
+<text x="32" y="495" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="15">1k, 5k, 10k and historical Random 50k: SD over 3 training seeds on one cohort.</text>
+<text x="32" y="518" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="15">Frontier: SD over 3 selection-seed means, each averaged over 3 training seeds. Missing sizes have no point.</text>
+<text x="32" y="541" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="15">Separate 5k extension (6 epochs): Random 81.30% · Label-aware 81.45%.</text>
+</svg>

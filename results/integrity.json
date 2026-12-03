@@ -1,0 +1,30 @@
+{
+  "train": {
+    "passed": true,
+    "manifest_entries": 150000,
+    "unique_ids": 150000,
+    "duplicate_count": 0,
+    "missing_count": 0,
+    "corrupt_or_unreadable_count": 0,
+    "valid_decodes": 150000,
+    "image_bytes": 46289753319,
+    "label_mismatch_count": 0,
+    "index_image_count": 150000,
+    "class_order_ok": true
+  },
+  "validation": {
+    "official_manifest_count": 41620,
+    "available_valid_count": 41620,
+    "missing_or_invalid_count": 0,
+    "passed": true,
+    "duplicate_count": 0,
+    "official_label_mismatch_count": 0,
+    "classes_with_both_labels_available": 18,
+    "validation_image_bytes": 12879458551,
+    "project_total_bytes": 74279569080,
+    "remaining_budget_bytes": 25720430920,
+    "previous_validation_download_bytes": 12875334881,
+    "download_required": false,
+    "test_images_downloaded": 0
+  }
+}

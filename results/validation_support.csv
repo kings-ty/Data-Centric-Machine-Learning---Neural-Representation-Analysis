@@ -1,0 +1,19 @@
+class_id,class_name,positive,negative,unknown,support_status
+/m/01g317,Person,7586,5886,28148,supported
+/m/09j2d,Clothing,7393,3921,30306,supported
+/m/0bt9lr,Dog,1593,115,39912,supported
+/m/015p6,Bird,698,124,40798,supported
+/m/0ch_cf,Fish,384,169,41067,supported
+/m/0k4j,Car,5214,1337,35069,supported
+/m/019jd,Boat,594,196,40830,supported
+/m/0199g,Bicycle,263,128,41229,supported
+/m/01mzpv,Chair,378,243,40999,supported
+/m/04dr76w,Bottle,260,148,41212,supported
+/m/07c52,Television,52,74,41494,supported
+/m/0hg7b,Microphone,117,124,41379,supported
+/m/02xwb,Fruit,566,688,40366,supported
+/m/09728,Bread,278,138,41204,supported
+/m/07k1x,Tool,131,204,41285,supported
+/m/05y5lj,Sports equipment,1463,545,39612,supported
+/m/07j7r,Tree,4480,4821,32319,supported
+/m/0c9ph5,Flower,2415,2233,36972,supported

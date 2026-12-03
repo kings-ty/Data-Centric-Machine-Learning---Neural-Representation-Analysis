@@ -1,0 +1,28 @@
+experiment: label_aware_1000
+model: resnet18
+pretrained: true
+weights: IMAGENET1K_V1
+num_classes: 18
+data:
+  train_manifest: manifests/data_efficiency_small/label_aware_1000.jsonl
+  val_manifest: manifests/official_validation.jsonl
+  subset_size: 1000
+  seed: 42
+  sampling: stable_blake2b_prefix
+  expected_observed_labels: 2775
+training:
+  mode: full_finetune
+  epochs: 3
+  batch_size: 64
+  learning_rate: 0.0001
+  optimizer: AdamW
+  weight_decay: 0.01
+  workers: 4
+  seed: 42
+  expected_optimizer_steps_per_epoch: 16
+evaluation:
+  metric: masked_map
+  min_positive: 10
+  min_negative: 10
+output_dir: runs/data_efficiency_small/label_aware_1000_seed42
+preflight_report: configs/checks/data_efficiency_small/cpu_preflight.json

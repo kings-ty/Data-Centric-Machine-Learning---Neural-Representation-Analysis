@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "configs": {
+    "e1_balanced_10k": {
+      "train_ids_sha256": "62e8d06a8dcb31432715f45b01e045782030d4f9a0360bb2af39eb40cf98b8fe",
+      "train_manifest_sha256": "f597d9d7a2209982108f51647f9c8511c5ae21d2e95912d3f670e44d1eece6f7",
+      "validation_manifest_sha256": "46ddddf1059df92ca7e0455e35bad93bc571f5d7f6357548a52d103f16f70c19"
+    }
+  }
+}

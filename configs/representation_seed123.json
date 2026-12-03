@@ -1,0 +1,28 @@
+{
+  "training_seed": 123,
+  "comparison_epochs": 3,
+  "selection_protocol": "highest_overall_validation_map_within_first_three_epochs",
+  "validation_manifest": "manifests/official_validation.jsonl",
+  "validation_database": "reports/official_validation_18classes.sqlite",
+  "pretrained_weights": "~/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth",
+  "models": {
+    "A": "runs/phase5_seed_repeats/linear_probe_10k_seed123",
+    "B": "runs/phase5_seed_repeats/full_finetune_10k_seed123",
+    "D": "runs/phase5_seed_repeats/partial_layer4_10k_seed123",
+    "E1": "runs/e1_balanced/e1_balanced_10k_seed123"
+  },
+  "layers": [
+    "layer1",
+    "layer2",
+    "layer3",
+    "layer4",
+    "avgpool"
+  ],
+  "pooling": "global_spatial_mean_per_channel",
+  "feature_dtype": "float32",
+  "cka_sample_size": 4096,
+  "plot_sample_size": 2048,
+  "analysis_seed": 42,
+  "minimum_class_support": 10,
+  "cpu_smoke_images": 8
+}

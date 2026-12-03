@@ -1,0 +1,25 @@
+experiment: full_finetune_10k
+model: resnet18
+pretrained: true
+weights: IMAGENET1K_V1
+num_classes: 18
+data:
+  train_manifest: expansion50k/combined_valid_train_150k.jsonl
+  val_manifest: manifests/official_validation.jsonl
+  subset_size: 10000
+  seed: 42
+  sampling: stable_blake2b_prefix
+training:
+  mode: full_finetune
+  epochs: 5
+  batch_size: 64
+  learning_rate: 0.0001
+  optimizer: AdamW
+  weight_decay: 0.01
+  workers: 4
+evaluation:
+  metric: masked_map
+  min_positive: 10
+  min_negative: 10
+output_dir: runs/phase5/full_finetune_10k
+preflight_report: configs/checks/phase5_cpu_preflight.json

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 565" role="img"><title>One selection change, eighteen class outcomes</title><desc>10k images · best validation mAP in epochs 1–3 · 3 paired training seeds</desc><rect width="960" height="565" fill="white"/>
+<text x="32" y="44" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="30">One selection change, eighteen class outcomes</text>
+<text x="33" y="74" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">10k images · best validation mAP in epochs 1–3 · 3 paired training seeds</text>
+<path d="M32 92 L928 92" stroke="#d5dfe6" stroke-width="1"/>
+<text x="46" y="137" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="19">A</text>
+<text x="46" y="176" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="30">82.66%</text>
+<text x="46" y="201" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Probe</text>
+<text x="228" y="137" fill="#7351a2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="19">D</text>
+<text x="228" y="176" fill="#7351a2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="30">83.07%</text>
+<text x="228" y="201" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Last stage</text>
+<text x="410" y="137" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="19">B</text>
+<text x="410" y="176" fill="#2566ad" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="30">82.03%</text>
+<text x="410" y="201" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Random</text>
+<text x="592" y="137" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="19">E1</text>
+<text x="592" y="176" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="30">83.35%</text>
+<text x="592" y="201" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Label-aware</text>
+<text x="774" y="137" fill="#b6511b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="19">E1-M</text>
+<text x="774" y="176" fill="#b6511b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="30">82.23%</text>
+<text x="774" y="201" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="16">Masked E1</text>
+<text x="32" y="252" fill="#173454" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="21">Class AP change   /   E1 minus B, percentage points</text>
+<rect x="32" y="271" width="143" height="65" fill="#e0f2ef"/>
+<rect x="32" y="271" width="123.80145624334688" height="5" fill="#087e78"/>
+<text x="40" y="299" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Television</text>
+<text x="40" y="324" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+8.63</text>
+<rect x="183" y="271" width="143" height="65" fill="#e0f2ef"/>
+<rect x="183" y="271" width="103.28398708533767" height="5" fill="#087e78"/>
+<text x="191" y="299" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Bread</text>
+<text x="191" y="324" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+7.16</text>
+<rect x="334" y="271" width="143" height="65" fill="#e0f2ef"/>
+<rect x="334" y="271" width="38.684929216777746" height="5" fill="#087e78"/>
+<text x="342" y="299" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Fruit</text>
+<text x="342" y="324" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+2.55</text>
+<rect x="485" y="271" width="143" height="65" fill="#e0f2ef"/>
+<rect x="485" y="271" width="37.23240073780517" height="5" fill="#087e78"/>
+<text x="493" y="299" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Chair</text>
+<text x="493" y="324" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+2.45</text>
+<rect x="636" y="271" width="143" height="65" fill="#e0f2ef"/>
+<rect x="636" y="271" width="33.614173283426254" height="5" fill="#087e78"/>
+<text x="644" y="299" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Bicycle</text>
+<text x="644" y="324" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+2.19</text>
+<rect x="787" y="271" width="143" height="65" fill="#e0f2ef"/>
+<rect x="787" y="271" width="33.22910855960625" height="5" fill="#087e78"/>
+<text x="795" y="299" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Person</text>
+<text x="795" y="324" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+2.16</text>
+<rect x="32" y="349" width="143" height="65" fill="#e0f2ef"/>
+<rect x="32" y="349" width="19.210029588979094" height="5" fill="#087e78"/>
+<text x="40" y="377" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Fish</text>
+<text x="40" y="402" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+1.16</text>
+<rect x="183" y="349" width="143" height="65" fill="#e0f2ef"/>
+<rect x="183" y="349" width="16.185598127680507" height="5" fill="#087e78"/>
+<text x="191" y="377" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Sports equipment</text>
+<text x="191" y="402" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+0.94</text>
+<rect x="334" y="349" width="143" height="65" fill="#e0f2ef"/>
+<rect x="334" y="349" width="13.495626778756833" height="5" fill="#087e78"/>
+<text x="342" y="377" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Tree</text>
+<text x="342" y="402" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+0.75</text>
+<rect x="485" y="349" width="143" height="65" fill="#e0f2ef"/>
+<rect x="485" y="349" width="11.762205873297953" height="5" fill="#087e78"/>
+<text x="493" y="377" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Microphone</text>
+<text x="493" y="402" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+0.63</text>
+<rect x="636" y="349" width="143" height="65" fill="#e0f2ef"/>
+<rect x="636" y="349" width="9.353226593205822" height="5" fill="#087e78"/>
+<text x="644" y="377" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Flower</text>
+<text x="644" y="402" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+0.45</text>
+<rect x="787" y="349" width="143" height="65" fill="#e0f2ef"/>
+<rect x="787" y="349" width="6.701153121259915" height="5" fill="#087e78"/>
+<text x="795" y="377" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Bird</text>
+<text x="795" y="402" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+0.26</text>
+<rect x="32" y="427" width="143" height="65" fill="#e0f2ef"/>
+<rect x="32" y="427" width="6.405615296559339" height="5" fill="#087e78"/>
+<text x="40" y="455" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Dog</text>
+<text x="40" y="480" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+0.24</text>
+<rect x="183" y="427" width="143" height="65" fill="#e0f2ef"/>
+<rect x="183" y="427" width="4.087916892990229" height="5" fill="#087e78"/>
+<text x="191" y="455" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Clothing</text>
+<text x="191" y="480" fill="#087e78" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">+0.08</text>
+<rect x="334" y="427" width="143" height="65" fill="#fbeae0"/>
+<rect x="334" y="427" width="3.3442471788752233" height="5" fill="#b6511b"/>
+<text x="342" y="455" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Car</text>
+<text x="342" y="480" fill="#b6511b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">-0.02</text>
+<rect x="485" y="427" width="143" height="65" fill="#fbeae0"/>
+<rect x="485" y="427" width="20.216843080130637" height="5" fill="#b6511b"/>
+<text x="493" y="455" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Bottle</text>
+<text x="493" y="480" fill="#b6511b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">-1.23</text>
+<rect x="636" y="427" width="143" height="65" fill="#fbeae0"/>
+<rect x="636" y="427" width="23.27532295880113" height="5" fill="#b6511b"/>
+<text x="644" y="455" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Boat</text>
+<text x="644" y="480" fill="#b6511b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">-1.45</text>
+<rect x="787" y="427" width="143" height="65" fill="#fbeae0"/>
+<rect x="787" y="427" width="47.41177013651832" height="5" fill="#b6511b"/>
+<text x="795" y="455" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="14">Tool</text>
+<text x="795" y="480" fill="#b6511b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" text-anchor="start" font-size="20">-3.17</text>
+<text x="32" y="540" fill="#213448" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" text-anchor="start" font-size="15">Signed values and strip lengths encode change. E1-M retains the E1 images and masks verified labels.</text>
+</svg>
